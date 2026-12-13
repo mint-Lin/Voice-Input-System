@@ -5,7 +5,7 @@
 - **[来源、改动与行为边界](RELEASE_NOTES.md)**；许可证为 **GPL-3.0-or-later**，原文见 [LICENSE](LICENSE)。不包含 WO Mic 安装包、模型权重、个人录音或运行日志。
 - 不要在同一虚拟环境并装旧的 `voice-input-method` 与本发行包，它们共享 import 和 CLI。
 
-以下保留上游项目的架构及扩展文档。Unix 命令和 `config.yaml` 中的 Linux 示例不能直接当作 Windows 快速安装流程；Windows 以专用教程及 `config.windows.yaml` 为准。
+
 
 ## 原工程功能与技术文档
 
