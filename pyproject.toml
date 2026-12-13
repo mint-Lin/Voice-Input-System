@@ -3,7 +3,7 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "voice-input-method"
+name = "voice-input-system"
 version = "3.1.0"
 description = "FunASR-based low-latency voice input method"
 readme = "README.md"
@@ -17,6 +17,7 @@ dependencies = [
     "numpy>=1.24",
     "PyYAML>=6.0",
     "noisereduce>=3.0",
+    "modelscope>=1.0",
 ]
 
 [project.optional-dependencies]

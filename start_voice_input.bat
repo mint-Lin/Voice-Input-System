@@ -1,7 +1,7 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-title Voice Input Method
+title Voice Input System
 
 if not exist ".venv\Scripts\python.exe" (
     echo [ERROR] Python virtual environment not found:
@@ -17,7 +17,7 @@ if not exist "config.windows.yaml" (
     exit /b 1
 )
 
-echo Starting Voice Input Method...
+echo Starting Voice Input System...
 echo Hold CapsLock to record; release it to transcribe.
 echo Short CapsLock presses still toggle uppercase.
 echo.
@@ -25,7 +25,7 @@ echo.
 set "EXIT_CODE=%ERRORLEVEL%"
 if not "%EXIT_CODE%" == "0" (
     echo.
-    echo [ERROR] Voice Input Method exited with code %EXIT_CODE%.
+    echo [ERROR] Voice Input System exited with code %EXIT_CODE%.
     pause
 )
 exit /b %EXIT_CODE%

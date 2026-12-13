@@ -1,4 +1,15 @@
-# Voice Input Method
+# Voice Input System
+
+这是基于 [pofice/voice-input-method](https://github.com/pofice/voice-input-method) 的 Windows 功能分支源码发布版。保留原有代码结构、识别模型调用、CapsLock/F7 行为及通过第三方 WO Mic 接入手机 USB 麦克风的方式；项目安装名称为 `voice-input-system`，内部模块和 CLI 名称为兼容继续保留。
+
+- **[下载 Release 源码包](https://github.com/mint-Lin/Voice-Input-System/releases)**：推荐下载 `Voice-Input-System-3.1.0-source.zip`，解压后安装，不是免安装 EXE。
+- **[Windows 安装与手机 USB 教程](WINDOWS_QUICKSTART.md)**：创建独立 `.venv` → 安装 `.[gui,windows]` → 自检 → 双击 `start_voice_input.bat`。
+- **[来源、改动与行为边界](RELEASE_NOTES.md)**；许可证为 **GPL-3.0-or-later**，原文见 [LICENSE](LICENSE)。不包含 WO Mic 安装包、模型权重、个人录音或运行日志。
+- 不要在同一虚拟环境并装旧的 `voice-input-method` 与本发行包，它们共享 import 和 CLI。
+
+以下保留上游项目的架构及扩展文档。Unix 命令和 `config.yaml` 中的 Linux 示例不能直接当作 Windows 快速安装流程；Windows 以专用教程及 `config.windows.yaml` 为准。
+
+## 原工程功能与技术文档
 
 基于 FunASR + PySide6 的低延迟中文语音输入法。GUI 与内核完全解耦，可被 AI agent 完整测试和扩展。
 

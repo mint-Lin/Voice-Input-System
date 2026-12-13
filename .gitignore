@@ -8,3 +8,10 @@ dist/
 build/
 benchmark/
 models/
+*.log
+.env
+.env.*
+!.env.example
+voice-recordings/
+recordings/
+config.local.yaml

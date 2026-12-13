@@ -7,4 +7,4 @@ hotkey: caps_lock
 toggle_hotkey: f7
 hotkey_backend: keyboard
 platform: windows
-window_title: Voice Input Method
+window_title: Voice Input System

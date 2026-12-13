@@ -1,0 +1,17 @@
+include LICENSE
+include README.md
+include RELEASE_NOTES.md
+include WINDOWS_QUICKSTART.md
+include VALIDATION.md
+include config.windows.yaml
+include config.yaml
+include start_voice_input.bat
+include hotwords.txt
+include CLAUDE.md
+recursive-include tests *.py *.wav *.mp3
+recursive-include demo *.png
+recursive-include tools *.py
+recursive-include macos *.sh *.plist
+recursive-include voice_input_method/resources *
+global-exclude *.pyc
+global-exclude *.log
